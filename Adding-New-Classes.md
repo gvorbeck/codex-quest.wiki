@@ -1,6 +1,6 @@
 
-* First add the new class to the `ClassNames` enum in `components/definitions.ts`
-* `SavingThrows.tsx`
+* First add the new Class name to the `ClassNames` enum in `components/definitions.ts`
+* Add the new Class's Saving Throws data to `components/CharacterSheet/SavingThrows/SavingThrows.tsx`
 * `CharacterClass.tsx`
 * `CharacterHitPoints.tsx`
 * `attackBonusTable.ts`
