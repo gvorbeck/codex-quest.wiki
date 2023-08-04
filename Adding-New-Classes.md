@@ -8,5 +8,5 @@ Note: When adding new races check for class requirements
 * Add the new Class's Attack Bonuses to `attackBonusTable.ts`
 * Add the new Class's specials and restrictions to `classDetails.js`
 * Add the new Class's experience point threshholds to `experience-points.js`
-* `LevelUpModal.tsx`
+* If the new class uses magic, add it's requirements to `LevelUpModal.tsx`
 * `CharacterSheet.tsx`
