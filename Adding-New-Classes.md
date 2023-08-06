@@ -9,5 +9,6 @@ Note: When adding new races check for class requirements
 * Add the new Class's Attack Bonuses to `data/attackBonusTable.ts`
 * Add the new Class's specials and restrictions to `data/classDetails.ts`
 * Add the new Class's experience point threshholds to `experience-points.js`
-* If the new class uses magic, add it's requirements to `LevelUpModal.tsx`
+* If the new class uses magic, add its requirements to `LevelUpModal.tsx`
+* If the new class uses magic, add its spells to `data/spells.json`
 * Sanity check your localhost `CharacterSheet.tsx` by creating a character of said Class.
