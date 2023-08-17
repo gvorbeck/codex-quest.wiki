@@ -3,7 +3,7 @@ Note: When adding new races check for class requirements
 * First add the new Class name to the `ClassNames` enum in `components/definitions.ts: ClassNames`
 * If a magic-using Class, add to `SpellLevels` interface in `components/definitions.ts: SpellLevels, SpellType`
 * Add the new Class's Saving Throws data to `data/savingThrows.ts`
-* Add the new Class's Ability and Race restrictions to `CharacterClass.tsx`
+* Add the new Class's Ability and Race restrictions to `components/CreateCharacter/CharacterClass/CharacterClass.tsx`
 * Add the new Class's Hit Dice to `CharacterHitPoints.tsx`
 * Add the new Class's Equipment Restrictions to `components/EquipmentStore/EquipmentAccordion/EquipmentAccordion.tsx : availableEquipmentCategories, itemIsDisabled`
 * Add the new Class's Attack Bonuses to `data/attackBonusTable.ts`
