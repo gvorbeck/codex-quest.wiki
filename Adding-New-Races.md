@@ -3,3 +3,5 @@
 * Add new Race Hit Dice (`src/components/CreateCharacter/CharacterHitPoints/CharacterHitPoints.tsx`)
 * Add Race disabled states (`src/components/CreateCharacter/CharacterRace/CharacterRace.tsx`)
 * Add Race description, specials, and restrictions (`src/data/raceDetails.ts`)
+* Saving Throws: (`src/components/CharacterSheet/SavingThrows/SavingThrows.tsx`)
+* Equipment: (`src/components/EquipmentStore/EquipmentAccordion/EquipmentAccordion.tsx`)
