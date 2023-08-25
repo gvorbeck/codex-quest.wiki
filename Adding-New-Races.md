@@ -1,7 +1,0 @@
-* Add new Race name to RacesNames enum (`src/components/definitions.ts`)
-* Go through the "Methods for disabling class choices" and "Methods for disabling combo class choices" and add new Race to proper methods (`src/components/CreateCharacter/CharacterClass/CharacterClass.tsx`)
-* Add new Race Hit Dice (`src/components/CreateCharacter/CharacterHitPoints/CharacterHitPoints.tsx`)
-* Add Race disabled states (`src/components/CreateCharacter/CharacterRace/CharacterRace.tsx`)
-* Add Race description, specials, and restrictions (`src/data/raceDetails.ts`)
-* Saving Throws: (`src/components/CharacterSheet/SavingThrows/SavingThrows.tsx`)
-* Equipment: (`src/components/EquipmentStore/EquipmentAccordion/EquipmentAccordion.tsx`)
